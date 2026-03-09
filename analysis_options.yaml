@@ -1,0 +1,28 @@
+# This file configures the Dart analyzer to statically analyze your code
+# for errors, warnings, and lints.
+#
+# Run `flutter analyze` to see the results.
+
+include: package:flutter_lints/flutter.yaml
+
+analyzer:
+  errors:
+    # Ignore this rule if you don't want braces warning
+    avoid_print: ignore
+    curly_braces_in_flow_control_structures: ignore
+    deprecated_member_use: ignore
+    duplicate_ignore: ignore
+    empty_statements: ignore
+    file_names: ignore
+    prefer_const_constructors: ignore
+    prefer_const_literals_to_create_immutables: ignore
+    unused_field: ignore
+    unused_import: ignore
+
+linter:
+  rules:
+    # You can customize rules here
+
+    # Example:
+    # avoid_print: false
+    # prefer_single_quotes: true
